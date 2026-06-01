@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0">
+	<title>【宇・夏至病】6_21 夏に至る病</title>
+<style>
+*{margin:0;padding: 0;font-size: 14px;font-family : 'メイリオ',Meiryo,Osaka,'ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro','ＭＳ Ｐゴシック','MS PGothic',sans-serif;}
+body{width: 100%;margin: 0;padding: 0;background-color: #f7f7f7;position: relative;}
+a{color: #666666;}
+a:hover{color: #CD0000;}
+h1{font-size: 21px;color: #666666;margin: 0px;padding: 0px;border-bottom: 1px solid #CCCCCC;}
+h2{font-size: 16px;color: #666666;margin: 5px;padding: 50px 0 0 0;border-bottom: 1px dotted #CCCCCC;}
+label{transition: all 0.2s;}
+#toggle{display: none;}
+#label_toggle{display: block;width: 100px;text-align: center;padding: 0;border: 2px solid #CD0000;background-color: #FFFFFF;color: #CD0000;border-radius: 15px;position: fixed;top: 10px;right: 10px;z-index: 1005;}
+#label_toggle:hover{background-color:#CD0000;color:#FFFFFF;}
+header{display: block;width: 0px;height: 100%;position: fixed;background-color: #FFFFFF;border-left: 1px solid #CCCCCC;z-index: 2;top: 0;right: 0;overflow-y: auto;overflow-x: hidden;transition: all 0.2s;padding: 50px 0 0 0;box-sizing: border-box;}
+#toggle:checked + header{width: 200px;}
+header label{display: block;width: 180px;margin:0 5px;padding: 5px;border-bottom: 1px dotted #EFEFEF;}
+header label input[type="checkbox"]{margin-right: 5px;}
+label:hover{cursor:pointer;background-color: #EFEFEF;}
+.wrapper{display: block;width: calc(100% - 30px);max-width: 1100px;padding: 30px 15px 100px 15px;margin: 0 AUTO;overflow: hidden;position: relative;background-color: #FFFFFF;}
+/* ログ部分 */
+dl{display: block;margin: 0;padding: 3px;box-sizing: border-box;}
+dl::after{display: block;content: "";clear: both;}
+dt{display: block;font-size: 0.8em;font-weight: bold;float: left;width: 100px;margin: 0;padding: 5px 5px;text-align: right;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+dd{display: block;width: calc(100% - 120px);margin: 0;padding: 2px;float: right;line-height: 1.8em;}
+.zatsudan{width: 95%;margin: 0 0 0 AUTO;background:#f7f7f7;border-left:1px solid #CCCCCC;}
+.other{background-color:#fff7ef;}
+.secret{width: 98%;margin: 0 0 0 AUTO;border-left:3px solid #CCCCCC;}
+.group{background:#f9f9f9;border-left:1px solid #CCCCCC;}
+@media (max-width:480px){
+  dt{display: inline-block;float: none;width: calc(100% - 6px);margin: 0;padding: 3px 0 0 3px;text-align: left;}
+  dd{display: inline-block;width: calc(100% - 6px);padding: 3px;float: none;}
+}
+</style>
+<style>
+.tab_0{background-color:#fff2f2;border-color:#b94047;}
+.tab_0.selected{display: none;}
+.tab_1{background-color:#ebf7ff;border-color:#63b7ff;}
+.tab_1.selected{display: none;}
+
+</style>
+</head>
+<body>
+<label for="toggle" id="label_toggle">表示/非表示</label>
+<input type="checkbox" name="toggle" id="toggle">
+<header>
+<label>▽ 非表示にするタブ</label>
+<label for="main"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="main">メイン</label>
+<label for="zatsudan"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="zatsudan">雑談</label>
+<label for="tab_0"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_0">天界</label><label for="tab_1"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_1">info</label>
+</header>
+<div class="wrapper">
+<h1>【宇・夏至病】6_21 夏に至る病</h1>
+<h2 id="day1">【宇・夏至病】6_21 夏に至る病</h2>
+<dl style="color:#6e6e6e" class="zatsudan"><dt>▼</dt><dd>    【お知らせ】<br>・ハウスルール等を画面上に表示しております。開始前にご一読ください。<br><br>・本卓はKPレス対応シナリオのため、一部の場面でPCの行動が制限されることがあります。（提示される選択肢より行動を決めてもらう等）<br><br>・ダイス結果や選択によりルートが分岐されます。いつもよりもKPへのゴネが効かないシナリオであることをご了承ください。<br><br>・これは全4話のキャンペーンシナリオの最終話です。<br>　あなたが無事、生き残れますように。   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    第四走者・宇選手　夏の陣　戦いも最終局面です<br>生存ルートは家に帰り、STR*4に成功する<br>ただひとつのみとなりました　厳しい状況です<br>果たして運命や如何に   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    クリチケあるけど　振り直しは敢えてさせないほうが物語として綺麗な気はするな………見守っていきましょう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ついにやってきました最終日　6/21   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    夏至だ～～～！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    夏至だぞ～～～～ｯｯ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    最終決戦の地にようこそ！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ついにここまで来ました   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    嬉しい　終わるのは悲しい   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    他のシリーズも買っとけばよかったのだわ～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    楽しんでもらえて何よりHAPPY   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    黄色い蝶は買ってた　未プレイ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    やって面白かったらまた回してあげる   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    やさい…………   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    まじでめちゃくちゃ楽しんでいる　るんるん   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    紫色の蛇はカートに入れるとこまではしてた　アホ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    あるある   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    本当にどう転ぶかわからん   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    まあまあまあまあ　選んだ道が正史なのでね   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    頑張るわよ～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    どっち行ってもどっちの良さもあるやで　楽しんでってくれや   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    心強いお言葉　安心して楽しむ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    へい！！！！！私が緊張してきたわ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    まあ肩の力抜けって＾＾   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ﾄﾞｷﾄﾞｷ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    行くぜ行くぜ行くぜ～～～～～～～～～～～～～！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    準備はいいか～～～～～～～！？！？！？？！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｵｰｰｰｰｰｯ！！！最終日よろしくお願いします！！！！！！！！！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    かわいい   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    景気のいい音！！！！！！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    では～～～泣いても笑ってもこれが最終日！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    元気よくやってまいりましょ～～～～～～！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    おねがいしま～～～～す！！！！！   </dd></dl>
+<dl style="color:#6e6e6e" class="zatsudan"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="zatsudan"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>親戚の家に泊まることになった。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>この村は、なんとなく、おかしい気がする。<br><br>理由は沢山ある。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>それをひとつずつ、振り返っていった。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>それはさておき。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>今日は6月21日。<br><br>夏至だ。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    **********************************<br><br><br><br>「夏に至る病」<br><br><br><br>最終話<br><br>　　夏に至る病<br><br><br><br>　作：稀彦 様<br><br><br><br>**********************************   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたはこの6月、ほとんどを親戚の家で過ごすことになっていた。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    理由はなんでもいい。<br>未成年であれば両親の仕事の都合であるだろうし、成人しているのであれば、住んでいるアパートが全焼したのかもしれない。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>いやはや全く、世の中、何が起こるかわからないものだから。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    日付で言うならば、6月1日から、6月22日まで。そこそこの期間だ。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたを受け入れたのは、叔父だった。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父はのどかな土地――言葉を選ばずに言うとクソ田舎――に平屋の一軒家を建て、そこで独り住んでいる。<br><br>その一室を、あなたは6月の大半間借りしていた。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父は言う。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「この村、ちょっと変わってるからさ。馴染むまで時間かかるかもね」<br><br>「あ、だから、ここにいる間に馴染めきれないかも」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「無理だな、って思ったら、すぐに逃げるんだよ。」<br><br>「他人の家にまでは入ってこないからさ」<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたはそんな話を聞き流しつつ。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>今日も、梅雨のわりに晴れている空を……<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>まるで、真夏のような空を、見上げていた。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>     <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    本日の気温は、38度。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    やばすぎ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    異常気象ではないかと疑う温度をたたき出しているが、ニュースにはなっていない。<br>この地域は毎年、こんなものらしい。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父は今日は朝から忙しそうにしていた。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    いつもニート……否、なんの仕事をしているのか不明な叔父であるが、やることがある日もあるようだ。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「うちの村はね、夏至の日は祭りを開くんだ」<br><br>「っていっても田舎の限界で、村のはずれにある鐘の周りで踊って、皆でお酒とか食べ物を持ち寄って、バカ騒ぎするだけなんだけどね」   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    叔父さんほんと何者なのよう   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「ま。一応、目玉イベントはあるんだよ」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「なんだと思う？」   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「ふーん？町内会の集まりがちょっと大きくなったってくらいかね」祭りというには小さそうだなと想像しながら   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「目玉イベント～？なにさ。ガラポン大抽選会とか？」適当に/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「町内会…そうかも、そのぐらいの規模感だよ。」くすくすと笑う<br><br>「まあ、この機会にこじつけてどんちゃん大騒ぎしたいのさ。何にもない村だからこそね」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「はい、残念～。はずれです」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「ほら、あれ。広場にあるでっかい鐘。」<br><br>「この村に初めて来たときに見せただろ？」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「あれを鳴らすのは、夏至の日だけなんだ。」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「それが目玉。」<br><br>「すっごいうるさいけど……体がびりびりして、迫力すごい」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「鐘、ついたことある？」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「夏至にだけ鳴らすかねなんて初めて聞いたワ」言うて思いつくのはせいぜい除夜の鐘程度だが   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「揺らして鳴らすタイプはやったことあるけど、つくのは経験ねーかも…？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「でしょ。だから宇も今日鳴らしてみるといいよ。」<br><br>「なんか、元気でるよ。知らないけど」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「いや適当すぎるだろ」びしっとツッコミを入れる   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「んまあ、ちょっと興味はあるけど。その祭りっていつからやんの？」やることなさすぎるし/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「あいて……はは」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「宇、ちゃんと話聞いてた？今日だよ、今日。夕方から」<br><br>「ほら、手伝ってくれるって言ったじゃないか。」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    そういえばそんなことを言われていた気がする。<br><br>興味があるかはさておき、行くしかない。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ほら、宇もいつまでもごろごろしてないで身支度して」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「そんなことも言ってたカモ」右から左に聞き流していた可能性<br>「んえ～～～～～～このクソ暑いのによくやるわマジでえ」床の冷たいところを探してうごうご転がったりしていたが、渋々起き上がります…/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「えっと、お酒はそれでしょ。ご飯はお隣の宮野さんたちが仕切ってるから、一旦うちはお酒と麦茶だけいいかな……最悪ニャンコつれていこう。猫は世界を救う」準備を進めながらぶつぶつ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「あ、そうだ！タオルとポカリ！」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「さすが夏至だよね。日照時間が一番長いからかめちゃくちゃ暑くなるんだ。」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「酒盛りが始まるのは夕方からだから、それまで動きっぱなしだよ。暑いよ。宇、ちゃんと持っていきなよ」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「ニャンコで守られる体裁なんてあるのかよ……」何もないにもほどがあるだろ<br>「へーい、そらそう。今からこんな熱中症アラートガンガンの気温なんだ、死人が出たっておかしくねーぞ。マジで水分塩分補給しっかりしようぜ」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「そうだね、ちゃんと気をつけなきゃ。ああ、あれどこにしまったっけ……確か倉庫の…」どたばた   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    慌ただしく駆け回る叔父を目で追いながら、あなたも身支度を進めることだろう。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「よし、荷物積み完了。宇、準備できたー？」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    スマホと財布を尻ポケへ、タオルを首にかけ、飲み物を手に持ち早速一口   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「ぷは。生き返った……うい～～オッケー。今行く～」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「よし、じゃあ行くよ～」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなた達は荷物をまとめ、家を出た。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    足元にまとわりついてくる猫をいなしながら車に乗り込み、叔父がエンジンをかける音を、助手席で聞く。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「忘れ物、ないよなあ。いっつも不安になるんだよね」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「意外と心配性なんか？忘れるほどの荷物もなくね？さっき言ってた酒と麦茶持った？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「持った！塩も持った」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「………あ、ニャンコ忘れた。まあいっか、暑いし忙しいしで構ってる暇ないだろうし」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「マジでニャンコ連れてくつもりだったんかい。いいから留守番させときなさい」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「はあい。それにしてもあの子、すっかり宇にも懐いてね……20日も経ったんだもんなあ」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「今日が君の最後の夜だねえ。そう思うと少し寂しくもあるね」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「祭り。大したもんじゃないけど、まあ、楽しんでいって。いい思い出になればいいな」/   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    最期の夜になりませんように   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…………」この村で経験してきたあれこれを思い返し一瞬言葉に詰まり…   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…寂しいなんて嬉しいこと言ってくれんじゃん。叔父さんもさっさといい人見つけな～」茶化す方向へさらりと話題を逸らした/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「はいはい、茶化すな」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父は苦笑いの後、にこりと笑う。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「まあ、宇みたいな都会っ子にはしんどい場所だったかもしれないけどね」<br><br>「でも、いい機会だと思って。最後まで存分に満喫していってよ」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「と、いうことで。出発進行～」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>そう言って、車を走らせる。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>ああ、<br>車内だというのに、めちゃくちゃ暑い。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    連れて行かれたのは、叔父の家から離れたところにある広場であった。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたはここに、一度だけ来たことがある。<br>この村に到着した日の案内で。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「初日に来ただけだよね、たぶん。まあ用事なんてないか、鐘があるだけだし」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    そう言って、叔父は車を止めた。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ここは村の人達もなかなか足を運ばないらしい。<br>理由は簡単だ。<br>本当に鐘以外、何もないのだ。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    なぜこんなところに鐘を設置したのだろうと疑問に思うほど、ここには何もない。<br>開けた土地の真ん中に鐘楼のようなものが建てられている。<br>本当に、ただそれだけ。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ＜知識＞   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    CCB&lt;=70 【知識】 (1D100&lt;=70) ＞ 72 ＞ 失敗  </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    幸先～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おしい   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    鐘楼とは寺院のなかにある建築物だ。<br>仏教法具の釣鐘、梵鐘をつるすために存在している。   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「ま～～～じでなんもねえよな…」いくらきょろきょろ見渡してもなんもねえ   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「鐘って寺とかにあるイメージなんだけど。ここはそうじゃねーのか…？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「んー……どうなのかな？あまり詳しくは知らないんだけど……」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「昔は、これで火事を知らせたんだって」<br><br>「火事の時に鳴らす鐘にしてはデカすぎるよね、めちゃくちゃ不便。たぶん嘘だよ」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「あー、昔は火事ってマジで大変だったらしいしな」<br>「………でもたしかにこれは使い勝手悪すぎるな…？」首を傾げた/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ね、そう思うよね」<br><br>「まあでも、村の人たちはそう信じてるっぽい。それがここの普通なんだ」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「あれがさっき家で教えた鐘。夏至の日の夜、皆で順番にあの鐘を鳴らしていくんだ」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「君も鳴らしてみなよ、あんなに大きな鐘を鳴らせるなんて、なかなかないでしょ？」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「へー、煩悩の数だけ鳴らすんかあ？最後の記念に景気よくやってくかあ」夏至に鳴らす鐘って何の意味があるんだか、と遠めに鐘を眺める/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    うんうん、とにこやかに頷いて<br>「さ、宇。荷下ろし手伝ってね」重たいクーラーボックスを手渡す/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「へーい。……重ｯ」汗をタオルで拭ってから素直にお手伝いします/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ありがとう、さすが。若人は頼りになるね～」ひゅう、と口笛   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父と話しながら荷物を降ろしていると、村人たちが続々とやってくる。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    村人たちはあなた達ににこやかに話しかけ、楽しそうに準備を進める。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    お菓子を持ってくる家。料理を持ってくる家。<br>あなた達のように、飲み物を持ってくる家。<br>犬を持ってくる家。様々。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    犬ｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父の言う通り、この村では、この夏至の日が祭りのようなものなのだろう。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>皆、笑顔で。<br><br>楽しそうで。<br><br><br>和やかな雰囲気だ。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ＜アイデア＞   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    CCB&lt;=55 【アイデア】 (1D100&lt;=55) ＞ 69 ＞ 失敗  </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    アイデアは低いから……仕方ない……仕方……   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    10d100 (10D100) ＞ 411[88,23,31,4,13,56,26,69,47,54] ＞ 411  </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    チケット使えば振り直しはできます   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「犬持ってきててワロタ…」/   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    振り直しがオススメって感じか…！？チャレンジしとこうかしら   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「……やはりニャンコは連れてくるべきだったか。でもあの子は暑がりだからな」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    使い道　うーん　ここがおすすめかも   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    せっかくだしチケット使おうかな　まあすぐ回収しますよ   </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>    [ 有野　宇 (うの　ひさし) ] クリチケ : 1 → 0   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    頼むよ   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    CCB&lt;=55 【アイデア】 (1D100&lt;=55) ＞ 47 ＞ 成功  </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ほんまに天才   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ﾔｯﾋﾟｰｰ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ふと、違和感を覚えた。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたは思った。<br><br>あまりに、和やかだった。<br>行方不明者がいるようには思えないほど、と。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    たしかに　それは　そう   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    だって、少なくとも昨日一人の少年はいなくなった。<br>その前にも、数人、いなくなっているはずだ。この村に来た客人が。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    そっか　昨日の今日だもんな…？   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>でも誰も、その話をしない。<br><br>心配していない。<br><br><br>気味が、悪い。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    0/1の正気度を失う。   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    1d100&lt;=70 【正気度ロール】 (1D100&lt;=70) ＞ 98 ＞ 失敗  </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    わお   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ﾎﾎｗｗｗ   </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>    [ 有野　宇 (うの　ひさし) ] SAN : 70 → 69   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    最大値が1なのでラッキー   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    えらかったということで！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    思ったよりゾッとしたのね   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「……………」うすら寒いものが込み上げる   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「俺の妄想や勘違いだった説。居なくなった人なんていなかったんや………」/   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    現実逃避   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    聞いてみてもいいんだろうか…   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    なにかお話ししたければ喋ってよきですよ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    わあい！   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    なんにも情報は落ちんが   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    流石に落ち着かなくなってきたので、叔父さんに直接聞く<br>「…なあ叔父さん。ここ数日で誰かいなくなった話とか聞いてねえ…？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたは、そう思った。思うことにした。思いたかった。<br><br>背筋に伝う、ひやりとつめたいものの感触を、無視したかった。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>でも、なにか…………やっぱりここは、何かがおかしい。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ん？」<br><br>「え？いなくなった？それって、何日か前に話してたペットの話じゃなくて？」   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「ちがくて。飼い主の方……と、あと少年………どっちも最近この村にいろいろ事情があってきてたらしいんだけど」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「うーん。さあ………特に耳にはしてないけど」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…………………………ｿｳ」<br>「ｴｰﾄじゃあ、行方不明の話じゃなくても、最近俺みたいにこの村に来た奴の話は？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「お客さん？そうだね、居るのかも。たまにあまり見慣れない人は見かけたかもしれないなあ」<br><br>「詳しくは知らないや」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「あっ、土屋さんのところにお酒あげに行かなきゃ」<br><br>「じゃあ宇、手伝いは程々に君も楽しみなね。みんなご馳走持ち寄ってるはずだから」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    そう言って、叔父はばたばたとその場を去っていく。/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…………まぼろし～～～～」一人で声真似をして下がり切った気分を無理やりあげる   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    IKKO？   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    あまり深く考えると気味の悪さにどんどん落ち込みそうなので、淡々と荷物を運ぶなどして準備を進めました…/   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    そうでもしないとやってらんないね　こわいね　がんばろう   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>次第に、日が暮れてくる。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>夜が来る。<br><br>長い暑い日が終わる。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>………通常ならば。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>本来夕焼けに差し掛かるだろう時間になっても、まだまだ空は明るかった。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    いや、少し変わった日の暮れ方をしているとでもいうのか。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    この村の周辺は、夕暮れだ。<br><br>しかしこの村の上空は、遠くの空よりも明るい。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    特に灯りを燈しているわけでもないはずなのに。<br><br>この広場を中心に、ぼんやりとした光が空を照らしていた。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>夜がやってきている。この村以外に。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>しかしこの村はまだ、明るい。<br><br>暑い。<br><br>夜の涼しさはやってこない。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>この村には、すでにもう、夏が来ている。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    さて。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたはここで、<br><br>叔父の家に帰るか、<br>この祭り会場にとどまるか、<br><br>選ぶことができる。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ルート分岐です   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    え～～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    わたしはここで悩んだ末に一旦風呂に入りました   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｗｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    帰ったとてなあ……   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    みんな長考してました　ゆっくり考えていいですよ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    う～～～～～～ん   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    叔父ちゃんの家は一応なんか守られしセーフゾーンなのかなあ…   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    うーんうーん   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    でもここまで来たら全部見てやりたい気持ちもあり   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    皆リタイアか逃げちゃったからね……   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    うわこれ残るな   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「………まだまだ夏至で遊べるドン？」夕方のくせにバカ明るい空を恨めし気に見上げて   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「思い出。思い出なー。この村のいい思い出の一つでも欲しいもんだよな全く」尻ポケからスマホを取り出し手空を一枚パシャリと記念撮影   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「鐘を鳴らしたらなんか元気出るらしいじゃん叔父さん曰く。……すげえ適当に言ってたけど」<br>「鐘に最後の期待を込めておきますかあ」祭り会場にとどまります/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「祭り会場にとどまる」<br><br>この選択でよろしいですか。<br><br>   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    はい！   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    わかりました、描写を進めていきます。   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    さよなら…   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    逃げろって言われたけど　ﾈ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたは広場に残った。<br><br>違和感があったかもしれない。<br>警戒心があったかもしれない。<br><br>それでも、好奇心には勝てなかった。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    勝てない　ねー   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>しかし、何かが起きるわけもなく。<br><br>   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ここで帰っちゃうのも俺じゃないよね……   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>飲み物を、酒をふるまわれ、村人たちと杯を交わした。<br>おいしい食事で腹も満たされ、気分が高揚していく。/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「かんぱーい！うーん、飯もうまけりゃ酒もうまい！は～～やっといい思い出作れそ～～～」辛うじて～～～～/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「お、宇。だいぶ出来上がってるね～」やっと仕事が終わった、と隣に座って一息   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「どう、満喫してる？……ほらこれ、佐藤さんのとこの焼鳥。おいしいよ～」1本どうぞ/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「お、焼き鳥やったあ。サイコ～！」ご機嫌で受け取りかぶりつく/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ね、おいしいでしょ………ああ、もうこんなに飲まされて。みなさんちょっとは勘弁してあげてくださいね～」宇に次々とビールを注ごうとする大人たちへ苦笑い   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「はっはっは、すまんすまん、兄ちゃんがあんまりいい飲みっぷり食べっぷりなもんでな！なあ」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「や～～～自慢じゃねえっすけど俺、結構大食いなんすよねえ」大食いのお店を渡り歩く程度には   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「今日で最後っすし、こうして村の皆さんとゴカンダンもできてよかったっす～」様々な薄気味悪さは酒で無理矢理彼方へ飛ばした/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「はっはっは、さっすが。シティボーイは言うことまでイケメンだねえ！！」<br><br>恰幅の良いおじさんにばしん、と背中を叩かれる。<br>どっと起こる笑い。隣で叔父もくすくすと笑っている。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ふふ、いい村でしょ」<br>叔父が横でつぶやく。/   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ﾝｯ……   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「……」思わず曖昧に笑ってしまい<br>「叔父さんは随分この村のこと気に入ってんのな」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「うん」<br><br>「嫌いになれないんだ。ド田舎で、不便なことばっかなのにね」<br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    目を細め、愛おしむように。そう語る。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    そして、ぱっと笑顔であなたを見た。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「さ、そろそろ鐘を鳴らす時間だよ」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「宇、真ん中のほうに行こうか」/   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    あの鐘を　鳴らすのは　俺！俺！俺俺俺俺～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    Ahh～↑↑↑ 真夏 のJamboree〜〜〜〜   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…ああ、件のなんか元気の出る鐘ね」内心どきりとしつつよっこらしょと声を出して立ち上がる/   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    やさしいきぱ　鳴らすぜおれは   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    わいわいと歓談していた周りの村人たちは、ぞろぞろとそちらへ向かっていく。<br><br>叔父はあなたの手を取り、鐘の元へと歩き出した。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    向かった先の鐘は、遠くで見るよりも大きかった。<br>大人の背丈以上はあるのではないか。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    まず、村人の一人が、大きく体をそらせながら、打った。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ごーーーーーーん。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｺﾞ~ﾝ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    鐘が、鳴る。<br><br>村人たちが歓声を上げる。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    体がびりびりと震え、揺れる空気を感じた。<br><br>確かに、どこか元気になる気がする。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    正気度を2D6回復する。   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    2d6 (2D6) ＞ 3[1,2] ＞ 3  </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    ?   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    しょっぱ   </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>    [ 有野　宇 (うの　ひさし) ] SAN : 69 → 72   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｶﾅｼｲ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    そのあとも、村人たちは続けて鐘をついていく。<br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>力いっぱい打つ駐在。<br><br>控えめに鳴らすおばあちゃん。<br><br>腕を大きくふって力任せにたたく、叔父。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「ほら！宇も！」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    笑顔で叔父があなたを呼ぶ。<br>次はあなたの番らしい。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    誘導されるまま、丸太につながった縄を握る。<br>さあ、どこまでの力で打つ？   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ＜STR*任意の値＞<br><br>5…力いっぱい<br>4…そこそこ<br>3…正直なめた   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    酔っぱらいに力のセーブなどきかない　そして自分　そもそもSTR低い<br>力の限りぶっ叩きます   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    CCB&lt;=10*5 【STR × 5】 (1D100&lt;=50) ＞ 71 ＞ 失敗  </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    あかんかったわ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ﾎﾎｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「世界が回る～」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    こーーん、と、少し気の抜けてしまう音がした。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    すこし、当たり所が悪かったようだ。正気度を1D6回復する。   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    1d6 (1D6) ＞ 1  </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    なんで   </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>    [ 有野　宇 (うの　ひさし) ] SAN : 72 → 73   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おもろいｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「はは、どんまいどんまい。もう一回やってみたら？」   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    鐘に嫌な思い出でもあるんか   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「いいぞいいぞ兄ちゃん！」「もう一発かましたれ～～～！！」/   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    これからできるよ   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「くそお…男、有野宇！もう一回やらせていただきます！！！」記念にとカメラを回して録音だけできる状態にして   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    もう一回同じ値でふっていいやつ…？   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「動画なら僕が撮るよ、宇。貸して」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    同じ値でいいです！   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ほら、かっこいいところ見せて～」REC中/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「気が利くねえ叔父さん。モテるよ～～～～！！」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    どっ、と笑いが起こる。<br>叔父はもう、とあきれ顔だ。   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    CCB&lt;=10*5 【ワンモアSTR × 5】 (1D100&lt;=50) ＞ 14 ＞ 成功  </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    やった～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    えらい！！   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ごーーーーーーん！   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    とてつもなく大きな音がした。<br>周りの村人も感嘆の声を上げている。いい場所を打てたらしい。<br>正気度を2D6回復する。   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    2d6 (2D6) ＞ 4[3,1] ＞ 4  </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    ﾝ……ｳﾝ…   </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>    [ 有野　宇 (うの　ひさし) ] SAN : 73 → 77   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「やるじゃねえか兄ちゃん！」「かっこいいぞ～！」「イケメーーン！！」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「バレちまっちゃしょうがねえな…」鼻こす<br>「電波が繋がったときは、youtubeで有野宇って検索してチャンネル登録ヨロシク～！」上機嫌で観衆に手を振りました/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    あなたのひょうきんな態度で、また場がどっと沸く。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「あっははは！ね、楽しいでしょう？ここじゃなきゃ、こんな経験なかなかできないよ」<br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    叔父が自分のことのように笑って言う。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    せやろか…   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「いい思い出になったね！」<br><br>「良い音も聞けたし、今年はこれで安泰！」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「おー。おもくそ力いっぱい叩く鐘はけっこー気持ちよかったかも」<br>「今年は安泰…やっぱなんかこの鐘鳴らすのにも意味があるんか」謎風習/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「気持ちよかった？ならなによりだ」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「うん。えーっとね、」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>とん、と。<br><br><br><br><br>   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｳﾋ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>あなたは背中を押された。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>バランスを崩し、数歩、たたらを踏む。<br><br>後ろを振り向く。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>そこには、<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>村人、全員が、<br><br>笑顔で立っていた。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    次の瞬間、視界が真っ暗になった。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｺﾜｲｯﾋﾟ…   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    一体、何が起きたのかわからない。<br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>目の前に手をのばす。<br>固い。これは金属だろうか。<br><br>息がしにくい。<br>密閉された空間なのだろうか。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    ＜アイデア＞+20％   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    俺が鐘に───？   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    CCB&lt;=55+20 【アイデア】 (1D100&lt;=75) ＞ 74 ＞ 成功  </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｱﾌﾞﾈ   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>まさかここは、鐘の中、だろうか。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>鐘を、あんな重そうなものを、落とされた？<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>背筋が冷える。<br><br>一体この鐘は何トンあるのだろう。<br>持ち上げることなんてできるはずがない。<br><br>/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「冗談じゃねえ、ケージの次は鐘かよ………」酔いが一気に醒める気持ちで、冷や汗を流しながらクソデカ溜息をひとつ吐き出す<br>「……あの。閉じ込められたんですけど…ッ！！！」力任せに中から蹴ったりする/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>分厚い金属の壁の奥で、声がする。<br><br>叔父の声が。<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「宇」<br><br>「鐘を鳴らす意味はね、本当はないんだ」/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…………ｴｰﾄ。どういうことか説明してもらっても？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「この鐘は一年に一度、この日だけ鳴らすんだ。」<br><br>「君みたいな子を、おびき寄せるために」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「重要なのは"この場"に客人を呼びよせることだから、さ。」<br><br>「鐘にそんな大した意味はないの」<br><br>   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「ああ…目的じゃなくて手段ってコト？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「うん。なんでかって言うとね」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>叔父は、淡々と語りだした。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「この村は病んでるんだ」<br>「生け贄を差し出さないと、夏が来るの。」<br><br>「夏は、熱すぎて。皆燃えちゃうんだ。」<br>「そういう神様がいる土地なの」<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「…………生け贄がいればね、」<br>「生け贄にだけ夏が来るんだ。」<br><br><br>「皆を助けてくれてありがとうね」<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>わはははは、と、笑い声が響く。<br><br>いやあしかし、今年はもう大丈夫だなぁ、なんて、和やかな声が。<br><br>/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「………すげえや。令和の時代に人柱ってコト？」遠く感じる笑い声を聞きながら、現実味のない話にどっと疲労感を感じて座り込む   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「…………この村がおかしいのは、全部そのビョーキのせいなわけ？」/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「うーん、どうなんだろうね。」<br><br>「不思議なことにさ。なぜか毎年、この日まで残ってくれる人は少ないんだ。」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「一体客人たちに、何が起きているんだか。普通に暮らしてもらってるだけなのにさ……」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「まあでも、今年は運がよかった」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「何回か危なかったけど。」<br><br><br>「君は、最後まで残ってくれた」<br><br><br>   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    叔父………   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    「ねえ、宇」<br><br>「言っておいたでしょう。」   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「馴染めなかったら逃げな、って」<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>「残ってるってことは、いいってことだもんね」<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「だってずっと、言っておいたもんね？」<br><br><br>   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    そうだね　毎話ごとにね　丁寧にね   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    だんだん、あなたの呼吸は荒くなる。   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    これは酸素が減っているからだ。<br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br>しかし。<br><br>密閉されているから、では、ない。<br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>熱い。熱されている。<br><br><br>鐘が、熱い。<br><br><br><br>/   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「……俺、しがないソロキャンパーだけどさ。いくら野外とはいえ鐘の中で寝る趣味はねーんだけど……」   </dd></dl>
+<dl style="color:#ff5722" class="main"><dt>有野　宇 (うの　ひさし)</dt><dd>    「それとキャンプファイヤーは、空が見えてないと、嫌なんだが………」意識がもうろうとしながら文句を垂れる/   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br>「…………ごめんね」<br><br><br>「でも、」<br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>「ありがとう。これで私たちは助かるよ」<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>燃えるような熱さの中、<br><br><br>そんな声を、聞いた。<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    **********************************<br><br><br><br>「夏に至る病」4話<br>6/21：夏に至る病<br><br><br>　　END2　「夏に至る」<br><br>　　探索者ロスト<br><br><br><br>**********************************<br>   </dd></dl>
+<dl style="color:#6e6e6e" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br><br>   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    夏に　至った────ｯ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    …………………ということで   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ようこそ　こちら側へ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    （腕広げ）   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｗｗｗｗｗｗｗｗｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    はぐした   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ぎゅ…………   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おつかれ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    いや～～～～～～～～～～～～   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    楽しかったな………   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    あのね   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｳﾝ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    正直　ロストのが似合うと　ずっと思っていた   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    最高   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ふふｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    あそこで逃げる理由が思いつかなかった～～～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    まあまあまず　シナリオ背景をお話しましょうかねえ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    わくわく   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    ■シナリオ背景<br>　これは生贄として目をつけられていた若者達が、生贄になるのか、逃げるのか、はたまたその途中で死ぬのか。たったそれだけの物語だ。<br><br>　この村は過去、クトゥグアの召喚に失敗し、ヤマンソが降り立った土地である。以降この土地は呪われ、夏至の日に生贄を捧げないと、ヤマンソが再来して燃えつくされてしまうようになった。毎年毎年、生贄を捧げるようになった。<br>　村人たちは外から客人を呼びこみ生贄にすることを決めた。村人たちだけでまかなうことは、現実的に不可能だからだ。客人の調達は各々が適当な理由を付け知人を連れ込むか、誘拐するか、様々であった。このシナリオの想定では、探索者は誘拐された側の人間である。よって、本当の親族なのか、親族だと呪文により思い込まされていたのか、それは好きに決定していい。しかしあなたがこの村にくることになった理由は捏造されたものであるため、家を燃やされたことにした人は安心していい。ちゃんとある。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ﾅﾝﾀﾞｯﾃｰｰｰｰｯ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    俺が独り身を心配していた叔父は　いない   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    その辺はわりとふわっとしている　いないことにしてもいいらしい<br>呪術的なアレで   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    続きまして　各話の概要   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    ■各話の簡単な真相<br><br>▼無事でよかった<br>　息子を生贄にされ、村を恨みながら死んだ一家が、同じような犠牲者を出さないようにかくまっていた話。<br>　登場していた少年、女性は、あなたのように救助はされていない。18日時点で村の外に脱出できている。<br>　幽霊だから仕方ないのかもしれないが、助け方を考えてほしい。そんな背景だ。<br><br>▼道端のいし<br>　人間を救う役割を持つ地蔵菩薩が、別次元の神から探索者を守ろうとした話。<br>　ここで手形をつけられると、最後、地蔵菩薩に護ってもらうことができる。しかし3話目でグレート・オールド・ワンの世界をのぞき込んでいる場合は、そこで守護を使い切っているため、機能しない。<br>　本来笑顔とはいいものであるはずなのに、人以外が笑っていると不気味になる。助け方を考えてほしい。そんな背景だ。<br><br>▼逃げ水、駆け足<br>　狂気に満ちたこの村に引き寄せられてやってきたゴグ＝フールが、ヤマンソの生贄を横取りした話。<br>　この村は親戚の言うように病んでいる。狂気によって。ゴグ＝フールは狂気を食べるため、ここを良い餌場だと認識した。<br>　少年は願い通り神には会えた。しかしその末路は、捕食、だ。それでも、この村で死ぬよりは幸せだったかもしれない。<br><br>▼夏に至る病<br>　この村は病んでいる。ヤマンソによって、狂気に浸食されている。<br>　探索者が燃えたなら、村が涼しくなる話。正しい夏が来る話。正しい夏に至った話。<br>　探索者が燃えなかったなら、村が熱くなる話。間違った夏が来る話。間違った夏に至った話。   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    面白～～～～～～～～～～！？！？！？！？   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    バカウケ地蔵　おまいだったのか……   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ね　実はね　守ってくれていたんだよね   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    この村は　わるい村   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    わるい村で悪いとされていることは　いいこと   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    は～～～～～～～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    各話のチャートもざっくりまとめたので書きます   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ありがて   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    1話目：家についていく／ついていかない<br>　　　 ついていかなければ速攻でシナリオ終了   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    2話目：お地蔵さんに腕を掴まれる／掴まれない<br>　　　 後遺症（恩恵）を持つか持たないか　エンド描写の若干の違い   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    なるほどね　各話のENDによってもロスト率が…   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    3話目：そもそも最初の段階で少年の誘いを断る→速攻でシナリオ終了<br>　　　 少年について神に会いに行く→ロスト<br>　　　 深淵を覗き込まない→生還<br>　　　 深淵を覗き込む→1d10／1d100SANチェック後親戚に救出され生還<br>　　　 SANが0になっても生還報酬を受けて生還扱い、命ある限り4話目に進む   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    4話目：祭り会場に残る → 生贄直行ルート・手形の有無で生死が決まる<br>　　　 家に帰り、親戚の腕を振り払えない→祭り会場に引き戻され生贄ルート・手形の有無で生死が決まる<br>　　　 家に帰り、親戚の腕を振り払う→階段落下2d6のダメージで耐久が1以上残れば生還   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    てな感じね！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    3話目の、なんとしてでも4話へ連れ込む感がこわくてすき   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    それなそれな   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    今回はいろいろ初めての選択が多い陣でしたね   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    逃げたとてまだまだ試練があるんだな～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    そう　逃げたらね　家探しになります   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    みんな賢明な判断だったのかな   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    1話はみんないっしょ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    2話<br>POWに失敗すると強制お地蔵様イベントが入って加護貰えんだ<br>POW成功すると選べる   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    POW失敗：真鍋<br>POW成功：千早・みなと・巴・宇<br>そこで振り返ったのは宇くんだけでした   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ほえ～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    マジ？？？？？ってなりながら性分的に納得した<br>し、今回の結末ももう決まってた気がする   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    なんとなく　死ぬだろうなという気は…あった…！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    3話<br>覗き込まない：真鍋・巴<br>覗き込む：千早・みなと・宇<br>宇はここで覗き込まなきゃ4話はどっち選択しても生還してた   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    うんうん　ここでかかったな…   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    でもなんか　止めずに見送った相手だから最後を見届けないといけないかなと思って……見ちゃった…   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    わかる　わたしもそうだった<br>ほぼ衝動   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    意外とのぞき込んでておもしろい   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ついてはいけないけど助けたかったので覗き込まない選択肢がなかったね……私は   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｳﾝｳﾝ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    考えた結果というより流れるように覗き込むたち   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    そうそう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    4話<br>祭り会場に残る：宇<br>あとみんな家に帰った<br>千早だけ腕を振りほどけず生贄ルート<br>あとはみんなダメージロール耐えて生還   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    らしいな～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    みなとさんだけ残ろうとした　めちゃくちゃ疑ってたからこそ現場に残ろうみたいなかんじだったんだけど<br>ストレートバドエンになるのもったいないかな……になっちゃってクリチケ破らせてアイデア振らせて　成功したので違和感をもう一回指摘して帰ってもらっちゃった   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    それもまたらしさが出てるな   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    今回宇さんは　村への違和感を感じさせるためにクリチケ破ってもらった<br>でも好奇心が勝つならそれを尊重しようと思い　今回のENDに至る   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    嬉しい　本当にありがとう　ﾍﾍｯ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    あ　あともう一個情報忘れてたや   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    余談だが。<br><br>親戚の腕にも手形がある。つまり、親戚だけは、村が全焼したENDの場合も逃げ延びている。<br>またあなたのもとに現れるかどうかは、タイマンverならばKP次第だろう。<br>KPレスverであれば、「いやあごめんごめん」等と言いながら、ひょっこり現れそうだ。   </dd></dl>
+<dl style="color:#6e6e6e" class="group tab_1"><dt>▼</dt><dd>    それでは最後に。<br><br>あなたは無事でしたか？<br>お付き合いどうも、ありがとうございました。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    というのが作者さん談です   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    は～～～～～～～～～～～～   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    叔父～～～～～～～～～！！！！！！！！！！！！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ゆるされぬ…………   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｺﾆｬﾛﾒｪ!!!!   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    好きだったわ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    気味悪くていい   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よかった   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    家に帰るシーンだともう少し叔父さんの裏面知れたかも   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    通ってない分岐読めるので過去陣のログぜひ読んでみてください   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ありがとうございます　シナリオも読みます   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    いえいいえい   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    楽しんでくれたならよかた～～～～～～～～～～！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    あ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    最高の夏至だったぜ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    そういえばなんですけど   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｳﾝ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    助っ人　見ていきませんか？   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    助っ人   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ポメベルの真の効果   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    怖くなっちゃったときはこれで元気を出してもらおうとしてました～～～～！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｴｲﾔｯ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    草   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    急にサンバのリズムが────   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    上様～～～♡   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｗｗｗｗｗｗｗｗｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    やばい　フルまともに聞いたの初めてかも   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ちょっとね　部屋が暗いので<br>それを照らせるぐらい眩しい人……と思っていた   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    まじ？職場で花金の定時後BGMこれだわ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ゴキゲンすぎない？？？？   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ゴキゲンになっている　皆で   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    楽しい職場でよい   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ポメってスゲー！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    これでホラー緩和して先に進んでもらっていた<br>頑張ったので見てもらった　おしまい   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    左の女の人　なんでかネットに素材転がってた   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    福利厚生の充実した卓   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    なんであるんだよ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    わかんない…………   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    みんな踊りたいんだな…   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    落差   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    こんぐらい差つけていかんと   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    本日4話目のスクショ場所こちらです   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    いただきます！！！！！！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    あ～～～～～～～～～～～面白かった～～～～～～終わっちゃった……   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よかった～～～～～～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    なんかね　黄色い蝶　夏至病PCで行くと趣深いらしいというのと　ロスト救済して向かうの正直アリみたいなことを作者さんが言ってたので   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    へ～～～って思ってなんかちょうどいいの探してたんだけどめんどくなっちゃった<br>別個体で行くわ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    通ったらまた回します   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    手厚すぎる　KISS   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ロスト救済探したことないんだよなあ～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    すごいむずい　ガキだしいろいろ考えなくていいこと考えてしまう　死亡届出したし戸籍消えたよな…とか   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    わかるわかる   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ロスト救済、うちよそ向けみたいなのは割と見たんだけどソロでちょうどいいのない　むずい<br>のでそのうち別な子でやるつもり   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    感想楽しみに待ってる   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    いえい　色シリーズ新シナリオ出るみたいだしやりたいなあ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    めっちゃ気になる～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    夏至病NPCの過去話よみて～～～～～～～～～～   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    叔父～～～～～～～～～～～～～～～～～ｯｯｯｯ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おばさ～～～～～～～～～～んｯｯ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    好きだったな……   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ﾖｶﾀ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    いっぱいお話してくれてありがとう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    あとこの作者さんのホラーKPレス、買うだけ買って手付けてないのいっぱいあるので<br>やっておもろいのあればこんな感じで回します   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ありがとうありがとうありがとう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    あとでログまとめと過去ログたちを送っておきます～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    パス共通です「kane」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    俺らの墓場   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    おけまる商事   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    うぇい！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    たぶん全部話したと思う　今のとこで聞いときたいのある？   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    大丈夫！！あとでシナリオも読む～～！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よろ～～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    結構自分で補完なり改変してる箇所あるかもなので許してくれ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    おかげで世界一楽しんだ　ありがとナス   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    どういたしまして～～～～～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    てなわけで！！！夏に至りました！！！おつかれ！！！！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    至ったｧ～～～～～～～～～～～～～～～～～～～   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    ありがとうございました………   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    手をがっちり握る   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よかったぜ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    固い握手   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    相性良さそうたち   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    それな   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    天国で仲良くしてね！！！！！！！！！！！！！！！！！！！！！！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    お前も鐘で死んだの？？？ウケる   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    仲よくしよう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ﾑｷ~~~~~~~~~うるさいやい！！！！！あたしは帰ったもんね！！！！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    一緒に親戚のとこのクーラー壊しに行こう   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    陰湿　幽霊電化製品には強いからきっと　やりましょう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ハイタッチ   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    いえい   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    いえい！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    てなわけで～～～～～第四走者：宇選手　惜しくもロストでした！！！<br>最高の夏至をありがとうな！！！！！！！！！！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    遺影～～～～～～～～！！！<br>こちらのセリフで～～～～～～～～～～す！！！！！最高の夏至でしたありがとう！！！！！！！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    遺影～～～～～～～～～～～！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ありがとありがとでした！！！いい夢見ような！！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おやすみい～～～～～～～！   </dd></dl>
+<dl style="color:#ff5722" class="zatsudan"><dt>有野　宇 (うの　ひさし)</dt><dd>    おやすみおやすみ～～～～～～～！   </dd></dl>
+
+</div>
+<footer></footer>
+
+<script>
+const Hide = (checkbox) => {
+  const elmntTarget = document.getElementsByClassName(checkbox.id)
+  for (let intCount = 0; intCount < elmntTarget.length; intCount++) {
+    const message = elmntTarget[intCount]
+    const contexts = message.className.split(' ')
+    let elmntChecked = checkbox.checked
+    contexts.forEach((context) => {
+      const contextCheckbox = document.getElementById(context)
+      if (contextCheckbox) {
+        elmntChecked &= contextCheckbox.checked
+      }
+    })
+    message.style.display = elmntChecked ? 'none' : ''
+  }
+}
+</script>
+</body>
+</html>
